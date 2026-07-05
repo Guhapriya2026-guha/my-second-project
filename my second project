@@ -1,0 +1,12 @@
+import streamlit as st
+
+st.title("📘 Paper Explainer for Students")
+
+st.write(" GenAI Demo Project")
+
+st.header("Research Paper Upload")
+
+uploaded_file = st.file_uploader("Upload PDF File", type="pdf")
+
+if uploaded_file:
+    st.success("PDF Uploaded Successfully!")
